@@ -110,7 +110,7 @@ This project is for **learning purposes only**. XOR encryption is **not secure**
 
 ## Author
 
-**Favour Madagu**
+**F.K Madagu**
 Cybersecurity & IT | C++ | Authentication Systems
 
 ---
